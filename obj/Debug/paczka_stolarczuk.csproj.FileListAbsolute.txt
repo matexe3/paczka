@@ -1,0 +1,11 @@
+C:\Users\user\Documents\csharp\paczka_stolarczuk\bin\Debug\paczka_stolarczuk.exe.config
+C:\Users\user\Documents\csharp\paczka_stolarczuk\bin\Debug\paczka_stolarczuk.exe
+C:\Users\user\Documents\csharp\paczka_stolarczuk\bin\Debug\paczka_stolarczuk.pdb
+C:\Users\user\Documents\csharp\paczka_stolarczuk\obj\Debug\paczka_stolarczuk.csproj.AssemblyReference.cache
+C:\Users\user\Documents\csharp\paczka_stolarczuk\obj\Debug\paczka_stolarczuk.Form1.resources
+C:\Users\user\Documents\csharp\paczka_stolarczuk\obj\Debug\paczka_stolarczuk.Properties.Resources.resources
+C:\Users\user\Documents\csharp\paczka_stolarczuk\obj\Debug\paczka_stolarczuk.csproj.GenerateResource.cache
+C:\Users\user\Documents\csharp\paczka_stolarczuk\obj\Debug\paczka_stolarczuk.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\csharp\paczka_stolarczuk\obj\Debug\paczka_stolarczuk.exe
+C:\Users\user\Documents\csharp\paczka_stolarczuk\obj\Debug\paczka_stolarczuk.pdb
+C:\Users\user\Documents\csharp\paczka_stolarczuk\obj\Debug\paczka_stolarczuk.exe.config
